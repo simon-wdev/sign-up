@@ -1,0 +1,26 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+
+
+#sidebar{
+    background-image: url("../assets/boat-format.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 30vw;
+    height: 100vh;
+}
+
+.logo{
+    position: relative;
+    top: 100px;
+    width: 30vw;
+    height: auto;
+}
+
+.logo img{
+    height: auto;
+    width: 30vw;
+}
