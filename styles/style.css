@@ -3,8 +3,21 @@ body{
     padding: 0;
 }
 
+input, label{
+    display: block;
+}
 
-#sidebar{
+.formObj{
+    float: left;
+    margin-left: 20px;
+}
+
+.flex-container{
+    display: flex;
+}
+
+
+#sideheader{
     background-image: url("../assets/boat-format.png");
     background-size: cover;
     background-repeat: no-repeat;
@@ -15,7 +28,7 @@ body{
 
 .logo{
     position: relative;
-    top: 100px;
+    top: 30px;
     width: 30vw;
     height: auto;
 }
@@ -23,4 +36,13 @@ body{
 .logo img{
     height: auto;
     width: 30vw;
+}
+
+#signUp{
+    margin: 20px;
+}
+
+p{
+    font-size: 2rem;
+    font-weight: bold;
 }
