@@ -1,7 +1,11 @@
 body{
     margin: 0;
     padding: 0;
-    background-color: #e5e5e5;
+    background-color: #FDF6EE;
+    color: #555555;
+    font-family: "Momo Trust Display", sans-serif;
+    font-weight: 400;
+    font-style: normal;
 }
 
 input, label{
@@ -39,10 +43,15 @@ input, label{
     width: 30vw;
 }
 
-p{
-    font-size: 2rem;
+.form-wrapper{
+    margin-top: 10vh;
+}
+
+.description{
+    font-size: 1.7rem;
     font-weight: bold;
-    margin-left: 20px;
+    margin-left: 30px;
+    width: 50vw;
 }
 
 .form{
@@ -58,6 +67,12 @@ form{
 }
 
 form h1{
+    color: #555555;
+    font-size: 1.5rem;
+    margin-left: 20px;
+}
+
+form p{
     margin-left: 20px;
 }
 
@@ -83,10 +98,35 @@ form h1{
 }
 
 label{
-    font-size: 1rem;
+    font-size: 1.2rem;
 }
 
 input{
-    height: 1.2rem;
+    height: 1.6rem;
+    width: 300px;
+    border: 2px solid #555555;
+    border-radius: 10px;
+}
+
+input[type="submit"]{
+    font-size: 1.3rem;
+    font-weight: bold;
+    height: 50px;
     width: 250px;
+    background-color: #FDF6EE;
+    color: #555555;
+
+}
+
+input[type="submit"]:hover{
+    background-color: #DFCCC8;
+    color: black;
+}
+
+a{
+    color: #F4DBC5;
+}
+
+a:hover{
+    color: #DFCCC8;
 }
